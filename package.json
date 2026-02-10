@@ -1,0 +1,21 @@
+{
+  "name": "fullstack-auth-system",
+  "version": "1.0.0",
+  "description": "Full-stack authentication system with FastAPI backend and React frontend",
+  "private": false,
+  "scripts": {
+    "start": "node start-servers.js",
+    "start:backend": "cd . && .venv\\Scripts\\activate.bat && uvicorn main:app --reload --host 127.0.0.1 --port 8000",
+    "start:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd frontend && npm install --legacy-peer-deps && cd ..",
+    "dev": "node start-servers.js"
+  },
+  "keywords": [
+    "authentication",
+    "fastapi",
+    "react",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "MIT"
+}
